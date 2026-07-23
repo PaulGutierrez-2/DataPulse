@@ -1,0 +1,7 @@
+{
+  "angular.enable-strict-mode-prompt": false,
+  "chat.tools.terminal.autoApprove": {
+    "npm run test": true
+  },
+  "git.ignoreLimitWarning": true
+}
